@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "TitanSecure",
+    "slug": "titansecure-mobile-prototype",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tydenbrooks.titansecure",
+      "config": {
+        "googleMapsApiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_IOS}"
+      }
+    },
+    "android": {
+      "package": "com.tydenbrooks.titansecure",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f2147"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "${EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_ANDROID}"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "apiBaseUrl": "${EXPO_PUBLIC_API_BASE_URL}"
+    }
+  }
+}
